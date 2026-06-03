@@ -1,0 +1,54 @@
+{
+  "name": "aurora-calendar-picker",
+  "version": "0.1.0",
+  "description": "Telegram inline-keyboard date+time picker bot service. Designed for n8n/HITL workflows. Inspired by karb0f0s/CalendarPicker (C#, archived 2021).",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "lint": "tsc --noEmit",
+    "docker:build": "docker build -t aurora-calendar-picker .",
+    "docker:run": "docker run --env-file .env -p 3000:3000 aurora-calendar-picker"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "calendar",
+    "datepicker",
+    "timepicker",
+    "n8n",
+    "hitl",
+    "human-in-the-loop",
+    "telegraf",
+    "inline-keyboard"
+  ],
+  "author": "Peter Ofner <peter@echtjetztki.at>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/echtjetztki/aurora-calendar-picker.git"
+  },
+  "homepage": "https://github.com/echtjetztki/aurora-calendar-picker#readme",
+  "bugs": {
+    "url": "https://github.com/echtjetztki/aurora-calendar-picker/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "fastify": "^5.2.0",
+    "luxon": "^3.5.0",
+    "pino": "^9.5.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}
